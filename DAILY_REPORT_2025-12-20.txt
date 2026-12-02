@@ -1,0 +1,17 @@
+=========================================
+🏦 BANKING SYSTEM - DAILY REPORT
+📅 Date Generated: 2025-12-20
+=========================================
+
+TIME       TYPE            AMOUNT     ID
+-------------------------------------------------------------
+16:20:38   Withdraw        $1.00      8ce78e
+16:29:02   Deposit         $2000.00   770fba
+
+-------------------------------------------------------------
+📊 SUMMARY STATISTICS:
+   • Total Transactions: 2
+   • Total Inflow (Deposits):  $2000.00
+   • Total Outflow (Withdraws): $1.00
+   • NET FLOW:                  $1999.00
+=========================================
